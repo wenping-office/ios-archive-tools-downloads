@@ -20,7 +20,8 @@
 
 - [下载安装包](https://github.com/wenping-office/ios-archive-tools-downloads/releases)
 - [获取激活码（ipauploader.top）](https://ipauploader.top/register)
-- [产品使用说明（中英文）](https://ipauploader.top/guide)
+- [Privacy Builder 使用说明（中英文）](https://ipauploader.top/guide#privacy-builder)
+- [IPA Uploader 使用说明（中英文）](https://ipauploader.top/guide#ipa-uploader)
 
 打开软件后，复制界面显示的设备注册码，在激活页面粘贴到对应产品下，选择使用天数并付款。回到付款弹窗点「我已支付」，然后将激活码复制回软件。忘记复制时，可在原付款浏览器打开激活页，通过「找回激活码」查询。
 
